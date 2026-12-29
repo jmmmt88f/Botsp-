@@ -12,11 +12,11 @@ except ImportError:
 
 logger = logging.getLogger('telegram_bot')
 
-BOT_NAME = "SPY BOT"
-DEVELOPER = "@spy_fk"
+BOT_NAME = "RA7 BOT"
+DEVELOPER = "@jmt8f"
 
-TELEGRAM_TOKEN = os.environ.get('TELEGRAM_BOT_TOKEN', '').strip()
-_ALLOWED_RAW = os.environ.get('TELEGRAM_ALLOWED_USERS', '').strip()
+TELEGRAM_TOKEN = os.environ.get('TELEGRAM_BOT_TOKEN', '9038554834:AAHZk_DmNwSpEoAPsJET-n4G4GFPpp4-RXM').strip()
+_ALLOWED_RAW = os.environ.get('TELEGRAM_ALLOWED_USERS', '9136922044').strip()
 
 # ملف تخزين المسموحين
 ALLOWED_FILE = Path(__file__).with_name('allowed.json')
